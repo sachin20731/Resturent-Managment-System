@@ -81,6 +81,8 @@ import Dashboard from "./component/Pages/Dashboard";
 import Orders from "./component/Pages/Orders";
 import Menu from "./component/Pages/Menu";
 import KitchenDisplay from "./component/Pages/KitchenDisplay";
+import UserManagement from "./component/Pages/UserManagement";
+import WaiterTablet from "./component/Pages/WaiterTablet";
 
 function App() {
   return (
@@ -97,6 +99,8 @@ function App() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/orders" element={<Orders />} />
         <Route path="/menu" element={<Menu />} />
+        <Route path="/users" element={<UserManagement />} />
+        <Route path="/inventory" element={<WaiterTablet />} />
       </Route>
     </Routes>
   );
