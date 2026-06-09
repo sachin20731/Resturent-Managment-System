@@ -106,10 +106,9 @@ export default function UserModal({
                 className="w-full border border-gray-200 rounded-xl px-4 py-2.5 text-gray-800 bg-white focus:outline-none focus:ring-2 focus:ring-green-500/30 focus:border-green-500 transition-all duration-200 cursor-pointer appearance-none "
               >
                 <option>ADMIN</option>
-                <option>MANAGER</option>
-                <option>CHEF</option>
+                <option>SCREEN</option>
+                <option>KITCHEN_STAFF</option>
                 <option>WAITER</option>
-                <option>CASHIER</option>
               </select>
             </div>
             <div>
@@ -151,7 +150,7 @@ export default function UserModal({
       </div>
 
       {/* Optional: Animation keyframes fallback - Tailwind animate-in requires plugin, but we use inline class */}
-      <style jsx>{`
+      <style >{`
         @keyframes fade-in {
           from { opacity: 0; transform: scale(0.96); }
           to { opacity: 1; transform: scale(1); }
